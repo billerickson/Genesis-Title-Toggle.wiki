@@ -1,3 +1,15 @@
+## 1.8.0 - Released March 23, 2018
+
+There are two big features in this release.
+
+1. I have personally tested and added support for **all 101 StudioPress child themes**. While most themes have always worked with this plugin, a few had moved the page title so required theme-specific code to be compatible. Genesis Title Toggle now works with Academy Pro, Business Pro, Centric, Interior Pro, Showcase Pro, and Studio Pro.
+2. Custom themes can now easily add support for Genesis Title Toggle if they move the page title. See [Integrating with a custom theme](#integrating-with-a-custom-theme) below for more information.
+
+If you find any issues, please report them in the [GitHub issues tab](https://github.com/billerickson/Genesis-Title-Toggle/issues) or [WordPress.org support forum](https://wordpress.org/support/plugin/genesis-title-toggle).
+
+
+
+# Customization
 ## Use on Posts or Custom Post Types
 
 Genesis Title Toggle only applies to pages by default. You can enable it for posts or other custom post types using the `be_title_toggle_post_types` filter.
