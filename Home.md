@@ -1,4 +1,4 @@
-## Use on Custom Post Types
+## Use on Posts or Custom Post Types
 
 Genesis Title Toggle only applies to pages by default. You can enable it for posts or other custom post types using the `be_title_toggle_post_types` filter.
 
