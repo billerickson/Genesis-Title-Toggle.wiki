@@ -1,3 +1,4 @@
+# Release Notes
 ## 1.8.0 - Released March 23, 2018
 
 There are two big features in this release.
